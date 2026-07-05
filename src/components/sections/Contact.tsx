@@ -40,12 +40,12 @@ export default function Contact() {
               </a>
 
               <a
-                href="tel:+910000000000"
+                href="tel:+91 7778088193"
                 className="group flex items-center gap-3 text-base md:text-lg font-medium w-fit"
               >
                 <Phone className="w-5 h-5 text-muted-foreground" />
                 <span className="relative">
-                  +91 00000 00000
+                  +91 7778088193
                   <span className="absolute left-0 -bottom-0.5 h-px w-full bg-foreground scale-x-0 origin-left transition-transform duration-300 group-hover:scale-x-100" />
                 </span>
               </a>
